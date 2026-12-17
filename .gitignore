@@ -1,0 +1,22 @@
+# SQLite database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Raw source datasets (not redistributed in this repository)
+*.csv
+
+# Temporary/editor files
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Operating system files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,40 @@
+CREATE TABLE staging_sales (
+    transaction_date TEXT,
+    sales_type TEXT,
+    is_return TEXT,
+    reason_of_return TEXT,
+    supplier TEXT,
+    product_no TEXT,
+    product_description TEXT,
+    product_division TEXT,
+    product_category TEXT,
+    product_subcategory TEXT,
+    product_segment TEXT,
+    store TEXT,
+    sales_channel TEXT,
+    qty_sold TEXT,
+    sales_amount TEXT,
+    cogs TEXT,
+    number_of_transactions TEXT
+);
+
+CREATE TABLE staging_inventory (
+    start_date TEXT,
+    end_date TEXT,
+    stock_status TEXT,
+    supplier TEXT,
+    product_no TEXT,
+    product_description TEXT,
+    product_division TEXT,
+    product_category TEXT,
+    product_subcategory TEXT,
+    product_segment TEXT,
+    store TEXT,
+    store_type TEXT,
+    sales_channel TEXT,
+    qty_on_hand TEXT,
+    stocks_selling_amount TEXT,
+    cost_of_stocks TEXT,
+    stock_unit_selling_price TEXT,
+    stock_unit_cost_price TEXT
+);
